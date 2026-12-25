@@ -1,9 +1,9 @@
 ---
 id: T01
 title: Educational Context
-version: "0.1"
+version: "0.2"
 date: 2026-12-25
-status: draft — unapproved
+status: approved for controlled development and testing only
 course: OBJ2111 — Object-Oriented Programming: Applied Reliability
 source_snapshot: d09cab041585877075df60d2b8fb7c99f8370263
 specification_snapshot: AI-Learning-Assistant@287ef69a7e907e33e5d1bb595799c3d6ec5b189d
@@ -21,7 +21,7 @@ OBJ2111 develops practical competence in building and improving dependable Java 
 
 The course expects students to do more than produce working code. They should understand and explain program behavior, justify design choices, analyze failure scenarios, test assumptions and transfer techniques to unfamiliar applications. The educational emphasis is independent reasoning about reliability, correctness and design.
 
-**Teacher-confirmed educational intention (source: OBJ2111-S02):** students should independently reason about Java programs; explain why implementations work; diagnose failures; compare approaches; and reuse learning when the problem or application changes. Teaching is problem-driven and application-centered. The AI Learning Assistant is intended to support understanding, analysis and reflection without replacing the intellectual work students are expected to undertake.
+**Teacher-stated educational intention (source: OBJ2111-S02):** students should independently reason about Java programs; explain why implementations work; diagnose failures; compare approaches; and reuse learning when the problem or application changes. Teaching is problem-driven and application-centered. The AI Learning Assistant is intended to support understanding, analysis and reflection without replacing the intellectual work students are expected to undertake.
 
 ## 2. Learner background and scope (CE-01, CE-02)
 
@@ -166,4 +166,4 @@ The manifest is `sources/MANIFEST.md`, version 1.0, blob SHA `e9f9d5c0f077ff2fd9
 
 ## 11. Status
 
-T01 v0.1 is a draft for teacher review. It has not been approved for Tutor use, student distribution or institutional assessment purposes. Approval must identify this exact version and scope. Material corrections or scope changes require a new version and corresponding T02/T03 review.
+T01 v0.2 preserves the educational content of the teacher-approved T01 v0.1, with one explicitly requested editorial terminology correction: “teacher-confirmed educational intention” is corrected to “teacher-stated educational intention.” This corrected version is approved for OBJ2111 course-specific AI Learning Assistant development and controlled testing only, subject to the limitations in T03. It is not authorized for institutional deployment, public distribution or actual student use. The approval does not resolve the open decisions documented in T03.
