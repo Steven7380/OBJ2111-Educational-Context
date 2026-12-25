@@ -3,7 +3,7 @@ id: T02
 title: Teacher Configuration
 version: "0.1"
 date: 2026-12-25
-status: draft — unapproved; unresolved operational choices remain
+status: approved for controlled development and testing only; unresolved operational choices remain
 course: OBJ2111 — Object-Oriented Programming: Applied Reliability
 related_artifacts: T01 v0.1; T03 v0.1
 source_snapshot: d09cab041585877075df60d2b8fb7c99f8370263
@@ -122,4 +122,4 @@ The prioritized questions and consequences are listed in T03. In particular, bef
 
 ## 7. Status
 
-T02 v0.1 is a draft, not an effective Tutor profile. It must be reviewed alongside T01 v0.1. No course or activity configuration is approved or activated by this document. Any teacher clarification that changes operational meaning must be reflected in T02 and cross-checked against T01/T03. Explicit approval must identify the exact T01/T02 versions and scope.
+T02 v0.1 is approved for OBJ2111 course-specific AI Learning Assistant development and controlled testing only, subject to the limitations and unresolved decisions in T03. This scoped approval does not make T02 an effective or activated Tutor profile and does not authorize institutional deployment, public distribution or actual student use. The approved scope is the OBJ2111 course-level context represented here; no particular semester/offering has been identified. Any future clarification that changes operational meaning must be versioned and cross-checked against T01/T03.
