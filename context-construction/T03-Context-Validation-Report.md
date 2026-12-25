@@ -14,7 +14,7 @@ related_artifacts: T01 v0.2; T02 v0.1; T04 v1.0
 
 ## 1. Executive result
 
-**Status: Drafts ready for teacher review — not approved.**
+**Status: T01 v0.2 and T02 v0.1 approved for controlled development and testing only; T04 v1.0 consolidated.**
 
 T01 v0.1, T02 v0.1 and this report have been constructed from all three educational sources listed in the OBJ2111 source manifest. The source snapshot and individual source contents were retrieved from one immutable course commit. The broadest educationally meaningful coverage supported by this package includes the course, all six learning units, the connecting inventory scenario, the two coursework activity contexts and the parsing/testing example.
 
@@ -139,7 +139,7 @@ The teacher need not answer every P3 question before reviewing T01/T02. Only dec
 
 - **T01 v0.2:** approved for OBJ2111 course-specific AI Learning Assistant development and controlled testing, following the requested editorial correction. Activity A/B remain intentionally partial.
 - **T02 v0.1:** approved for the same scoped development and controlled testing, as a transparent record of established safeguards and unresolved settings; not an effective or activated Tutor profile.
-- **T03 v0.1:** identifies achieved coverage, traceability, gaps and decisions. This report is AI self-review, not independent validation.
+- **T03 v0.2:** records scoped teacher approval, the requested editorial correction and T04 consolidation alongside achieved coverage, traceability, gaps and decisions. This report is AI self-review, not independent validation.
 
 The teacher approval is scoped to OBJ2111 course-specific AI Learning Assistant development and controlled testing, subject to this report. It does not authorize institutional deployment, public distribution or actual student use.
 
