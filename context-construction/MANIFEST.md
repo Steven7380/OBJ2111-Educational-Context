@@ -3,7 +3,7 @@
 **Course:** OBJ2111 — Object-Oriented Programming: Applied Reliability  
 **Offering:** Not yet identified  
 **Manifest version:** 0.2  
-**Status:** Draft construction snapshot — T01 v0.2/T02 v0.1 approved for controlled testing only; T04 v1.0 constructed  
+**Status:** T01 v0.2 and T02 v0.1 approved for controlled testing only; T04 v1.0 consolidated  
 **Generated:** 2026-12-25
 
 ## Source snapshot
@@ -31,6 +31,8 @@
 | T02 Teacher Configuration | 0.1 | Approved for controlled development/testing only | `context-construction/T02-Teacher-Configuration.md` | CC-01–11; AC-A and AC-B with AC-01–14 status; system safeguards; unresolved permissions/modes/pathway/assessment authority. |
 | T03 Context Validation Report | 0.2 | Updated validation report | `context-construction/T03-Context-Validation-Report.md` | Actual source coverage; bidirectional traceability; readiness; integrity findings; prioritized teacher decisions and limitations. |
 
+| T04 Course Context | 1.0 | Approved for controlled development/testing only | Preservation-first consolidation of T01 v0.2 and T02 v0.1; operational settings and unresolved qualifications retained. |
+
 ## Achieved coverage
 
 - **Well-supported:** course identity/purpose (offering unresolved), assumed learner background, seven expected outcomes, scope and boundaries, teacher educational intentions, all six units, inventory application, detailed parsing/testing example, anticipated difficulties as hypotheses.
@@ -45,6 +47,7 @@ The teacher explicitly approved T01 v0.1 and T02 v0.1 for OBJ2111 course-specifi
 ## Revision history
 
 - v0.1 — Initial draft construction from pinned OBJ2111 source snapshot; generated 2026-12-25.
+- v0.2 — Recorded teacher's scoped approval, corrected T01 terminology (T01 v0.2), and T04 v1.0 consolidation; generated 2026-12-25.
 
 ## Controlled-testing consolidation
 
