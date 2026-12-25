@@ -14,7 +14,7 @@ related_artifacts: T01 v0.1; T02 v0.1
 
 ## 1. Executive result
 
-<badge color="warning">Drafts ready for teacher review — not approved</badge>
+**Status: Drafts ready for teacher review — not approved.**
 
 T01 v0.1, T02 v0.1 and this report have been constructed from all three educational sources listed in the OBJ2111 source manifest. The source snapshot and individual source contents were retrieved from one immutable course commit. The broadest educationally meaningful coverage supported by this package includes the course, all six learning units, the connecting inventory scenario, the two coursework activity contexts and the parsing/testing example.
 
