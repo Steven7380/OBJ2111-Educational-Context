@@ -1,13 +1,13 @@
 ---
 id: T03
 title: Context Validation Report
-version: "0.1"
+version: "0.2"
 date: 2026-12-25
-status: teacher review required
+status: validation record updated after scoped teacher approval; limitations remain
 course: OBJ2111 — Object-Oriented Programming: Applied Reliability
 source_snapshot: d09cab041585877075df60d2b8fb7c99f8370263
 specification_snapshot: AI-Learning-Assistant@287ef69a7e907e33e5d1bb595799c3d6ec5b189d
-related_artifacts: T01 v0.1; T02 v0.1
+related_artifacts: T01 v0.2; T02 v0.1; T04 v1.0
 ---
 
 # T03 — OBJ2111 Context Validation Report
@@ -20,7 +20,7 @@ T01 v0.1, T02 v0.1 and this report have been constructed from all three educatio
 
 **Construction readiness:** sufficient for a meaningful course-level educational-context draft and partial activity-level drafts. **Not sufficient for operational Tutor activation or complete assessment configuration.** Activity specifications, institutional assessment authority and student AI-use authorization are absent. Missing detail is localized to the dependent activities/settings; it does not invalidate the supported course-level context.
 
-No T04 has been constructed. No T01/T02 approval has been inferred.
+T01 v0.1 and T02 v0.1 were explicitly approved by the teacher for OBJ2111 course-specific AI Learning Assistant development and controlled testing, subject to the limitations in this report. T01 was corrected as expressly requested and versioned T01 v0.2; the only change was “teacher-confirmed educational intention” to “teacher-stated educational intention.” T04 v1.0 has now been consolidated for controlled development and testing only. No institutional deployment, public distribution, actual student use or Tutor activation is authorized.
 
 ## 2. Snapshot and specification record
 
@@ -137,21 +137,21 @@ The teacher need not answer every P3 question before reviewing T01/T02. Only dec
 
 ## 7. T01/T02 readiness and review focus
 
-- **T01 v0.1:** ready for substantive educational review at course/unit level; Activity A/B are intentionally partial. Review especially the reliability synthesis in §8 and the interpretation of the inventory scenario and parsing example.
-- **T02 v0.1:** ready for configuration review as a transparent record of established safeguards and unresolved settings; not ready as an effective operational profile.
+- **T01 v0.2:** approved for OBJ2111 course-specific AI Learning Assistant development and controlled testing, following the requested editorial correction. Activity A/B remain intentionally partial.
+- **T02 v0.1:** approved for the same scoped development and controlled testing, as a transparent record of established safeguards and unresolved settings; not an effective or activated Tutor profile.
 - **T03 v0.1:** identifies achieved coverage, traceability, gaps and decisions. This report is AI self-review, not independent validation.
 
-The teacher should review the exact versions and indicate any corrections, clarifications, or scope-specific approval. A broad statement of satisfaction should not be interpreted as approval of future revisions or institutional authorization.
+The teacher approval is scoped to OBJ2111 course-specific AI Learning Assistant development and controlled testing, subject to this report. It does not authorize institutional deployment, public distribution or actual student use.
 
 ## 8. Revision and approval record
 
 | Artifact | Version | Status | Approval |
 |---|---|---|---|
-| T01 Educational Context | 0.1 | Draft | Not requested / not approved |
-| T02 Teacher Configuration | 0.1 | Draft | Not requested / not approved |
-| T03 Context Validation Report | 0.1 | Review report | Not an approval artifact |
+| T01 Educational Context | 0.2 | Approved for controlled development/testing only | Teacher approval of v0.1 plus explicitly requested editorial correction |
+| T02 Teacher Configuration | 0.1 | Approved for controlled development/testing only | Explicit teacher approval |
+| T03 Context Validation Report | 0.2 | Review report | Not an approval artifact |
 
-No T04 has been constructed. T04 remains gated on explicit teacher approval of identifiable T01 and T02 versions and scope. Public publication, institutional authorization and Tutor activation are separate decisions and are not requested or performed in this phase.
+T04 v1.0 has been constructed through preservation-first consolidation of T01 v0.2 and T02 v0.1. The teacher approved construction for controlled testing only. Public distribution, institutional authorization, actual student use and Tutor activation remain separate and are not authorized or performed.
 
 ## 9. Limitations
 
